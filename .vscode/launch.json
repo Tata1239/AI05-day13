@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Task 1: Chunking Compare",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chunking_compare.py",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "Task 2: Hybrid Search + Rerank",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/hybrid_rerank.py",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "Task 4: Hit Rate & MRR",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/eval_metrics.py",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "Mini-Project 1: Evaluate RAG v1 vs v2 (30 Qs)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/eval_rag_v2.py",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

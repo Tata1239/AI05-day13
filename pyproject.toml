@@ -1,0 +1,20 @@
+[project]
+name = "ai05-day13"
+version = "0.1.0"
+description = "Week 3 Day 13 (AI05): Chunking, BM25+Vector RRF Hybrid Search, Cross-Encoder Reranking, Retrieval Metrics, and RAG v2 Mini-Project"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0.0",
+    "google-genai>=1.0.0",
+    "numpy>=2.0.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=3.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.0",
+    "nbclient>=0.10.0",
+    "nbformat>=5.10.0",
+    "pytest>=8.0.0",
+]

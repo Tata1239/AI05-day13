@@ -1,0 +1,30 @@
+{"id": 1, "question": "How many paid annual leave days do full-time employees get per year?", "answerable": true, "expected_source": "01_annual_leave.md", "keywords": ["20", "annual leave"]}
+{"id": 2, "question": "How many unused annual leave days carry over into Q1 and when do extra days expire?", "answerable": true, "expected_source": "01_annual_leave.md", "keywords": ["5", "march 31"]}
+{"id": 3, "question": "When is a medical certificate required for sick leave?", "answerable": true, "expected_source": "02_sick_leave.md", "keywords": ["3", "consecutive"]}
+{"id": 4, "question": "Before what time should I notify my manager in Slack for sick leave?", "answerable": true, "expected_source": "02_sick_leave.md", "keywords": ["09:30"]}
+{"id": 5, "question": "How many weeks of paid parental leave do primary caregivers receive?", "answerable": true, "expected_source": "03_parental_leave.md", "keywords": ["16 weeks"]}
+{"id": 6, "question": "How many weeks of paid leave do secondary caregivers receive?", "answerable": true, "expected_source": "03_parental_leave.md", "keywords": ["6 weeks"]}
+{"id": 7, "question": "What are the daily meal and nightly hotel caps for business travel?", "answerable": true, "expected_source": "04_travel_expenses.md", "keywords": ["50", "220"]}
+{"id": 8, "question": "Within how many days must travel receipts be uploaded for reimbursement?", "answerable": true, "expected_source": "04_travel_expenses.md", "keywords": ["14"]}
+{"id": 9, "question": "How much is the home office ergonomic stipend and when do employees qualify?", "answerable": true, "expected_source": "05_home_office_stipend.md", "keywords": ["600", "30-day"]}
+{"id": 10, "question": "What is the annual learning and development budget and does it roll over?", "answerable": true, "expected_source": "06_learning_budget.md", "keywords": ["1,200", "roll over"]}
+{"id": 11, "question": "Which three days of the week are hybrid employees on-site?", "answerable": true, "expected_source": "07_remote_work_policy.md", "keywords": ["tuesday", "wednesday", "thursday"]}
+{"id": 12, "question": "What are the core collaboration hours for remote and hybrid staff?", "answerable": true, "expected_source": "07_remote_work_policy.md", "keywords": ["10:00", "15:00"]}
+{"id": 13, "question": "In which two months do performance reviews take place?", "answerable": true, "expected_source": "08_performance_reviews.md", "keywords": ["june", "december"]}
+{"id": 14, "question": "How much is the referral bonus and when is it paid?", "answerable": true, "expected_source": "09_referral_bonus.md", "keywords": ["2,000", "90-day"]}
+{"id": 15, "question": "What mandatory training must new hires finish before the end of Week 1?", "answerable": true, "expected_source": "10_onboarding_schedule.md", "keywords": ["security awareness", "harassment"]}
+{"id": 16, "question": "What is the minimum corporate passphrase length and is periodic rotation enabled?", "answerable": true, "expected_source": "11_password_policy.md", "keywords": ["14", "disabled"]}
+{"id": 17, "question": "Are SMS text-message codes allowed for corporate MFA?", "answerable": true, "expected_source": "12_mfa_policy.md", "keywords": ["not permitted"]}
+{"id": 18, "question": "Which VPN do engineers use and what is the inactivity timeout?", "answerable": true, "expected_source": "13_vpn_access.md", "keywords": ["wireguard", "8 hours"]}
+{"id": 19, "question": "How often are corporate laptops replaced and what battery capacity qualifies for early swap?", "answerable": true, "expected_source": "14_laptop_replacement.md", "keywords": ["36 months", "70%"]}
+{"id": 20, "question": "Where should vendor security questionnaires be submitted before SaaS trials?", "answerable": true, "expected_source": "15_software_approval.md", "keywords": ["#it-security"]}
+{"id": 21, "question": "Within how many hours must suspected phishing or lost devices be reported to security@acme.internal?", "answerable": true, "expected_source": "16_incident_response.md", "keywords": ["1 hour"]}
+{"id": 22, "question": "Which data classification tier covers customer PII and API keys?", "answerable": true, "expected_source": "17_data_classification.md", "keywords": ["restricted"]}
+{"id": 23, "question": "What tag keeps cloud sandbox instances running past the 20:00 UTC auto-shutdown?", "answerable": true, "expected_source": "18_cloud_sandbox_limits.md", "keywords": ["keep-alive=true"]}
+{"id": 24, "question": "Which Wi-Fi SSID is for external visitors and how many days do offboarding staff have to return laptops?", "answerable": true, "expected_source": "19_wifi_guest_network.md", "keywords": ["acme-guest"]}
+{"id": 25, "question": "What is the company stock ticker symbol and current share price?", "answerable": false, "expected_source": null, "keywords": []}
+{"id": 26, "question": "Who won the 2022 FIFA World Cup final?", "answerable": false, "expected_source": null, "keywords": []}
+{"id": 27, "question": "What is a classic recipe for sourdough bread?", "answerable": false, "expected_source": null, "keywords": []}
+{"id": 28, "question": "What is the office cafeteria's Friday lunch menu?", "answerable": false, "expected_source": null, "keywords": []}
+{"id": 29, "question": "Which dental insurance provider covers orthodontic braces?", "answerable": false, "expected_source": null, "keywords": []}
+{"id": 30, "question": "What is the current interest rate on corporate 401k loans?", "answerable": false, "expected_source": null, "keywords": []}
